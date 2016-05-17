@@ -1,4 +1,4 @@
-How to install standalone stravistix build (.zip)
+How to install stravistix build archive
 ==========
 
 *Note: You can install this extension in any chrome based browser (Opera, Chromium, Comodo Dragon, RockMelt, CoolNovo, ...)*
