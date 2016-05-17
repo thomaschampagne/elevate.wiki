@@ -1,7 +1,9 @@
-How to install stravistix build archive
-==========
+You may have downloaded a zip file from http://thomaschampagne.github.io/stravistix/builds/
+
+Here are the install steps for your browser.
 
 *Note: You can install this extension in any chrome based browser (Opera, Chromium, Comodo Dragon, RockMelt, CoolNovo, ...)*
+## Install Steps:
 
 * Extract the downloaded zip onto your file system
 
