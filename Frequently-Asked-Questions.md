@@ -28,7 +28,7 @@ _By default, every 60 minute(s), your history will be automatically synced while
 
 _Does your activity has heart rate data? If not it's normal_
 
-_If yes this could be a problem from Alpha versions. report me the problem here: https://goo.gl/forms/Q8W4JTUlG9JuquY13, don't forget to give activity link. Link **gpx** file is a plus for debug_
+_If yes this could be a problem from Alpha versions. report me the problem here: https://goo.gl/forms/Q8W4JTUlG9JuquY13, don't forget to give activity link. Think about sharing a private activity or account ;). Link **gpx** file is a plus for debug._
 
 _Redo a full sync to make it appear as workaround._
 
