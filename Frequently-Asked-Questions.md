@@ -16,7 +16,7 @@ _Don't worry, update may have cleared it because it was required. Just start a n
 
 * **How auto sync works?**
 
-_By default, every 60 minutes(s), your history will be automatically synced while browsing strava.com. In other words, auto sync is triggered if 60 minutes(s) have been flow out since your last synchronisation. You can customize this time in settings._
+_By default, every 60 minute(s), your history will be automatically synced while browsing strava.com. In other words, auto sync is triggered if 60 minute(s) have been flow out since your last synchronisation. You can customize this time in settings._
 
 * **I'm not seeing my today training after a sync or auto sync**
 
