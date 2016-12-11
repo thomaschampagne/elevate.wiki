@@ -10,6 +10,12 @@ _No you can't at the moment, but if you're a developer you can dig in!_
 
 # 2/ Multi fitness trend (Alpha testing...)
 
+* **How Multi fitness trend works?**
+
+_You should have an help/info button in the zone dedicated to the graph._
+![image](https://cloud.githubusercontent.com/assets/151973/21080661/fe5041b8-bfb4-11e6-98ca-9fe349083840.png)
+
+
 * **My history disappeared, why?**
 
 _Don't worry, update may have cleared it because it was required. Just start a new sync..._
@@ -22,7 +28,7 @@ _By default, every 60 minute(s), your history will be automatically synced while
 
 _Does your activity has heart rate data? If not it's normal_
 
-_If yes this could be a problem from Alpha versions. report me the problem here: https://goo.gl/forms/Q8W4JTUlG9JuquY13, don't forget to give activity link. Link to **gpx** file is a plus_
+_If yes this could be a problem from Alpha versions. report me the problem here: https://goo.gl/forms/Q8W4JTUlG9JuquY13, don't forget to give activity link. Link **gpx** file is a plus for debug_
 
 _Redo a full sync to make it appear as workaround._
 
@@ -34,7 +40,7 @@ _Just perform a manual sync should update names and types in your history. An au
 
 _Case not supported at the moment, redo a full sync to make it appear as workaround._
 
-* **After a re-uploaded of an activity, i can't see it in my history**
+* **After a delete/re-uploaded of an activity, i can't see it in my history**
 
 _Case not supported at the moment, redo a full sync to make it appear as workaround._
 
