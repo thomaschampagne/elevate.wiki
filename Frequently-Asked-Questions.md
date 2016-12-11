@@ -38,7 +38,7 @@ _Just perform a manual sync should update names and types in your history. An au
 
 * **After deleted an activity on strava, i'm still able to see it**
 
-_Case not supported at the moment, redo a full sync to make it appear as workaround._
+_Case not supported at the moment, redo a full sync to make it disappear as workaround._
 
 * **After a delete/re-uploaded of an activity, i can't see it in my history**
 
