@@ -8,11 +8,17 @@ _Yes here: https://addons.opera.com/fr/extensions/details/stravistix-for-strava/
 
 _No you can't at the moment, but if you're a developer you can dig in!_
 
+* **Can i use StravistiX extension with multiple strava accounts on same browser?**
+
+_Yes. By using chrome local accounts. It's the proper use of multiple users + guests on your chrome browser._ 
+
+_See: https://support.google.com/chrome/answer/2364824?hl_
+
 # 2/ Multi fitness trend (Alpha testing...)
 
 * **How Multi fitness trend works?**
 
-_You should have an "info button (i)" in top right and corner of the zone where is displayed the fitness graph._
+_You should have an "info button (i)" in the top right and corner of the zone where is displayed the fitness graph._
 
 * **My history disappeared, why?**
 
