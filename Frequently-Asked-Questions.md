@@ -12,9 +12,7 @@ _No you can't at the moment, but if you're a developer you can dig in!_
 
 * **How Multi fitness trend works?**
 
-_You should have an help/info button in the zone dedicated to the graph._
-![image](https://cloud.githubusercontent.com/assets/151973/21080661/fe5041b8-bfb4-11e6-98ca-9fe349083840.png)
-
+_You should have an "info button (i)" in top right and corner of the zone where is displayed the fitness graph._
 
 * **My history disappeared, why?**
 
