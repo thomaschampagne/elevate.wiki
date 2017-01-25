@@ -40,7 +40,7 @@ _Redo a full sync to make it appear as workaround._
 
 _Just perform a manual sync should update names and types in your history. An auto sync can also trigger this process depending on some conditions._
 
-* **After deleted an activity on strava, i'm still able to see it**
+* **After activity deletion on strava, i'm still able to see it**
 
 _Case not supported at the moment, redo a full sync to make it disappear as workaround._
 
