@@ -14,7 +14,7 @@ _Yes. By using chrome local accounts. It's the proper use of multiple users + gu
 
 _See: https://support.google.com/chrome/answer/2364824?hl_
 
-# 2/ Multi fitness trend (Alpha testing...)
+# 2/ Multi fitness trend (BETA)
 
 * **How Multi fitness trend works?**
 
