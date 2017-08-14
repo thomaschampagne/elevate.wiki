@@ -52,6 +52,10 @@ _Redo a full sync to make it appear as a workaround._
 
 # 4/ Others
 
+* **How do I export a segment effort to my GPS**
+?????
+
+
 * **I can't find my question**
 
 _This FAQ is in the making.... Created December 2016!_
