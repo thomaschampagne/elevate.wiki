@@ -1,0 +1,1 @@
+![intellij_default_karma_config](https://user-images.githubusercontent.com/151973/29488320-a349edf4-8508-11e7-88b5-444ee3ef9327.png)
