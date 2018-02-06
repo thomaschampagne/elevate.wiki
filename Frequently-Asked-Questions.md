@@ -1,4 +1,4 @@
-# 1/ Global questions
+# Common
 
 * **Can I install StravistiX extension in Chrome browser?**
 
@@ -18,7 +18,7 @@ _Yes. By using Chrome local accounts. It's the proper way to have multiple users
 
 _See: https://support.google.com/chrome/answer/2364824?hl_
 
-# 2/ History synchronisation
+# History synchronisation
 
 * **How auto-sync works?**
 
@@ -32,9 +32,9 @@ _Performing a manual sync should update the names and activity types in your his
 
 _Try to reinstall your Chrome/Opera/... browser.  Users who experienced this have fixed the problem by a new and fresh browser installation._
 
-# 3/ Multi Fitness Trend
+# Fitness Trend
 
-* **How does Multi Fitness Trend work?**
+* **How does Fitness Trend work?**
 
 _Click the "info button (i)" in the top right corner of the fitness graph for further information._
 
@@ -49,13 +49,3 @@ _Does your activity have heart rate data or cycling power data? If not, that is 
 _If yes, this could be a problem with the StravistiX extension. Report the problem here: https://goo.gl/forms/Q8W4JTUlG9JuquY13, don't forget to give a Strava activity link. Think about sharing a private activity or account ;). Link **gpx** file is a plus for debugging._
 
 _Redo a full sync to make it appear as a workaround._
-
-# 4/ Others
-
-* **How do I export a segment effort to my GPS**
-?????
-
-
-* **I can't find my question**
-
-_This FAQ is in the making.... Created December 2016!_
