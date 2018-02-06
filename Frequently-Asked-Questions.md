@@ -42,10 +42,10 @@ _Click the "info button (i)" in the top right corner of the fitness graph for fu
 
 _Don't worry, an extension update may have needed to clear your history. Just start a new sync to restore the information._
 
-* **I'm not seeing today's training after a sync or auto-sync**
+* **I'm not seeing some activities after a sync, re-sync or auto-sync**
 
-_Does your activity have heart rate data or cycling power data? If not, that is normal behaviour._
+_Quoting fitness trend app section:_
 
-_If yes, this could be a problem with the StravistiX extension. Report the problem here: https://goo.gl/forms/Q8W4JTUlG9JuquY13, don't forget to give a Strava activity link. Think about sharing a private activity or account ;). Link **gpx** file is a plus for debugging._
+>This fitness trend is "Multi-sports" oriented as long as you hold a heart rate monitor and/or cycling power meter and/or swimming activities having distance & time.
 
-_Redo a full sync to make it appear as a workaround._
+_Does your activity have heart rate data or cycling power data? If not, it's an expected behaviour. If yes, redo a full sync to make it appear as a workaround._
