@@ -1,4 +1,4 @@
-You may have downloaded stravistix as a build (.zip) file. Here are the install steps for your browser...
+You may have downloaded elevate as a build (.zip) file. Here are the install steps for your browser...
 
 *Note: You can install this extension in any chrome based browser (Opera, Chromium, Comodo Dragon, RockMelt, CoolNovo, ...)*
 ## Install Steps:
@@ -9,7 +9,7 @@ You may have downloaded stravistix as a build (.zip) file. Here are the install 
 
 * Tick **Developer Mode** checkbox
 
-* Disable the official **StravistiX for Strava** extension (if you use it in your chrome) to avoid any conflicts with the version you are installing now.
+* Disable the official **Elevate for Strava** extension (if you use it in your chrome) to avoid any conflicts with the version you are installing now.
 
 * Click **Load Unpacked Extension** button, then choose the folder  you extracted from downloaded zip file. And click OK.
 
