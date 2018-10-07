@@ -1,1 +1,1 @@
-A problem ? Read the FAQ: https://github.com/thomaschampagne/stravistix/wiki/Frequently-Asked-Questions
+A problem ? Read the FAQ: https://github.com/thomaschampagne/elevate/wiki/Frequently-Asked-Questions
