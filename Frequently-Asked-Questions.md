@@ -1,27 +1,46 @@
-#### Fitness trend: my form does not fall after an effort while my fitness and fatigue goes up
+## Fitness trend
 
-It's a normal behaviour, your form will drop the day after your effort. Form = (Yesterday Fitness) - (Yesterday Fatigue). Open helper in fitness trend feature for more details.
+**Where can i find a guide for this feature?**
 
-#### My synced activities in Elevate don't match with Strava.
+_Open Elevate App, click Fitness Trend feature, and click on [Fitness Trend help icon](https://i.imgur.com/tYsVzkQ.png)._
 
-Try to perform a "Sync all activities". Activities names, types and count will be updated on all your history.
+**How fitness, fatigue and form are working?**
 
-#### Can I use Elevate extension with multiple Strava accounts in the same browser?
+_Open Elevate App, click Fitness Trend feature, and click on [Fitness Trend help icon](https://i.imgur.com/tYsVzkQ.png)._
 
-Yes. By creating new local accounts in your browser. If chrome take a look at this: https://support.google.com/chrome/answer/2364824?hl
+**What are HRSS, TRIMP, PSS, RSS, SSS?**
 
-#### Can I install Elevate extension in Firefox browser?
+_They are stress scores. To understand them, open Elevate App, click Fitness Trend feature, and click on [Fitness Trend help icon](https://i.imgur.com/tYsVzkQ.png)._
 
-Not yet. It works but it's currently experimental at the moment.
+**My form does not fall after an effort while my fitness and fatigue goes up... Why?!**
 
-#### Can I install Elevate extension in Opera browser?
+_It's a expected behaviour, your form will drop the day after your effort. Form = (Yesterday Fitness) - (Yesterday Fatigue). Open helper in fitness trend feature for more details._
 
-Yes. Download opera extension from https://thomaschampagne.github.io/elevate/
+## Synced activities
+**My synced activities in Elevate don't match with Strava. How to fix that?**
 
-#### Can I install Elevate into Safari, Edge, or Internet Explorer browsers?
+_Try to perform a "Sync all activities". Activities names, types and count will be updated on all your history._
 
-No.
+## Multiple Strava Accounts / Data collision
 
-#### My problem is not listed.
+**Can I use Elevate extension with multiple Strava accounts on same computer?**
 
-Try to uninstall and reinstall extension. A new and fresh installation can solve your problem.
+_Yes. By creating new local accounts in your browser. If chrome take a look at this: https://support.google.com/chrome/answer/2364824?hl_
+
+## Supported browsers
+
+**Can I install Elevate extension in Firefox browser?**
+
+_Not yet. It works but it's currently experimental at the moment._
+
+**Can I install Elevate extension in Opera browser?**
+
+_Yes. Download opera extension from https://thomaschampagne.github.io/elevate/_
+
+**Can I install Elevate into Safari, Edge, or Internet Explorer browsers?**
+
+_No._
+
+## My problem is not listed
+
+_Seek for issues listed here: https://github.com/thomaschampagne/elevate/issues. You can also ask reddit here: https://www.reddit.com/r/Strava/. If problem persist. Try to uninstall and reinstall extension. A new and fresh installation can solve your problem._
