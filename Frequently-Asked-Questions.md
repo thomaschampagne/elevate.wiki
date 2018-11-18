@@ -25,7 +25,7 @@ _Try to perform a "Sync all activities". Activities names, types and count will 
 
 **Can I use Elevate extension with multiple Strava accounts on same computer?**
 
-_Yes. By creating new local accounts in your browser. If chrome take a look at this: https://support.google.com/chrome/answer/2364824?hl_
+_Yes. By creating new local accounts in your browser. If chrome take a look at this [Google chrome help page](https://support.google.com/chrome/answer/2364824?hl)_
 
 ## Supported browsers
 
@@ -35,7 +35,7 @@ _Not yet. It works but it's currently experimental at the moment._
 
 **Can I install Elevate extension in Opera browser?**
 
-_Yes. Download opera extension from https://thomaschampagne.github.io/elevate/_
+_Yes. Download opera extension from [https://thomaschampagne.github.io/elevate/](https://thomaschampagne.github.io/elevate/)_
 
 **Can I install Elevate into Safari, Edge, or Internet Explorer browsers?**
 
@@ -43,4 +43,8 @@ _No._
 
 ## My problem is not listed
 
-_Seek for issues listed here: https://github.com/thomaschampagne/elevate/issues. You can also ask reddit here: https://www.reddit.com/r/Strava/. If problem persist. Try to uninstall and reinstall extension. A new and fresh installation can solve your problem._
+_First seek for existing issues listed here: [https://github.com/thomaschampagne/elevate/issues](https://github.com/thomaschampagne/elevate/issues)._
+
+_You can also ask reddit here: [https://www.reddit.com/r/Strava/](https://www.reddit.com/r/Strava/)._
+
+_If problem persist. Try to uninstall and reinstall extension. A new and fresh installation can solve your problem._
