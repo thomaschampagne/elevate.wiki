@@ -1,10 +1,10 @@
-## Fitness trend
+## Fitness Trend
 
-**Where can i find a guide for this feature?**
+**Where can I find a guide for this feature?**
 
 _Open Elevate App, click Fitness Trend feature, and click on [Fitness Trend help icon](https://i.imgur.com/tYsVzkQ.png)._
 
-**How fitness, fatigue and form are working?**
+**How do fitness, fatigue, and form work?**
 
 _Open Elevate App, click Fitness Trend feature, and click on [Fitness Trend help icon](https://i.imgur.com/tYsVzkQ.png)._
 
@@ -14,10 +14,10 @@ _They are stress scores. To understand them, open Elevate App, click Fitness Tre
 
 **My form does not fall after an effort while my fitness and fatigue goes up... Why?!**
 
-_It's a expected behaviour, your form will drop the day after your effort. Form = (Yesterday Fitness) - (Yesterday Fatigue). Open helper in fitness trend feature for more details._
+_This is the expected behaviour, your form will drop the day after your effort. Form = (Yesterday Fitness) - (Yesterday Fatigue). Open helper in fitness trend feature for more details._
 
 ## Synced activities
-**My synced activities in Elevate don't match with Strava. How to fix that?**
+**My synced activities in Elevate don't match with Strava. How can I fix that?**
 
 _Try to perform a "Sync all activities". Activities names, types and count will be updated on all your history._
 
@@ -25,17 +25,17 @@ _Try to perform a "Sync all activities". Activities names, types and count will 
 
 **Can I use Elevate extension with multiple Strava accounts on same computer?**
 
-_Yes. By creating new local accounts in your browser. If chrome take a look at this [Google chrome help page](https://support.google.com/chrome/answer/2364824?hl)_
+_Yes. By creating new local accounts in your browser. If using Chrome, take a look at this [Google Chrome help page](https://support.google.com/chrome/answer/2364824?hl)_
 
 ## Supported browsers
 
 **Can I install Elevate extension in Firefox browser?**
 
-_Not yet. It works but it's currently experimental at the moment._
+_Not yet. It works but it's currently experimental._
 
 **Can I install Elevate extension in Opera browser?**
 
-_Yes. Download opera extension from [https://thomaschampagne.github.io/elevate/](https://thomaschampagne.github.io/elevate/)_
+_Yes. Download the Opera extension from [https://thomaschampagne.github.io/elevate/](https://thomaschampagne.github.io/elevate/)_
 
 **Can I install Elevate into Safari, Edge, or Internet Explorer browsers?**
 
