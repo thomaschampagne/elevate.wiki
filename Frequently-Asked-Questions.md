@@ -19,6 +19,7 @@
 ### Zones settings
 
 - **I can't load anymore the zone settings menu, what can i do?**
+
     _In Elevate app open the "Advanced menu" (accessible from 3 dots menu), then click "Reset zone settings"._
 
 ### Synced activities
