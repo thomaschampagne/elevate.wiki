@@ -16,6 +16,12 @@
 
     _This is the expected behaviour, your form will drop the day after your effort. Form = (Yesterday Fitness) - (Yesterday Fatigue). Open helper in fitness trend feature for more details._
 
+### Year Progressions
+
+- **I can't see my virtual rides in my year progressions. Why?**
+
+    _Please make sure you ticked **VirtualRide** in **Activity Types** selection fields._
+
 ### Zones settings
 
 - **I can't load anymore the zone settings menu, what can i do?**
