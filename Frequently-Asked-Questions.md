@@ -16,6 +16,12 @@
 
     _This is the expected behaviour, your form will drop the day after your effort. Form = (Yesterday Fitness) - (Yesterday Fatigue). Open helper in fitness trend feature for more details._
 
+- **My "Indoor Cycling" activities doesn't have PSS and no impulsion is shown in Fitness Trend... Why?!**
+
+    _This is a common issue. You have to make sure that these activities are flagged as **"Indoor Cycling"** in strava ([like this](https://user-images.githubusercontent.com/151973/52002844-4d8fc080-24c3-11e9-8725-9284314ad082.png)). Otherwise power stream is not accessible, and PSS is not calculated. After setting the flag manually on your activities in strava, just perform a **clear & re-sync activities** in Elevate app. Problem should be fixed._
+
+    _Also you may have an option on your GPS to set your training session as "Indoor". So when uploading to strava, the flag **"Indoor Cycling"** is automatically set._
+
 ### Year Progressions
 
 - **I can't see my virtual rides in my year progressions. Why?**
