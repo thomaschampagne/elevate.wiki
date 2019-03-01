@@ -1,3 +1,13 @@
+### Backup/restore synced activities
+
+- **Where can i `backup` my Elevate synced activities?**
+
+    _Open Elevate App, click the "sync" button in top right and corner, then click [Backup activities](https://i.imgur.com/kSIej9z.png)._
+
+- **Where can i `restore` a backup of my Elevate synced activities?**
+
+    _Open Elevate App, click the "sync" button in top right and corner, then click [Restore activities](https://i.imgur.com/kSIej9z.png)._
+
 ### Fitness Trend
 
 - **Where can I find a guide for this feature?**
