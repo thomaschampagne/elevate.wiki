@@ -14,9 +14,13 @@
 
     _Open Elevate App, click Fitness Trend feature, and click on [Fitness Trend help icon](https://i.imgur.com/tYsVzkQ.png)._
 
+    _This video also provide some help: https://www.youtube.com/watch?v=dJMbJ4VAHKk_
+
 - **How do fitness, fatigue, and form work?**
 
     _Open Elevate App, click Fitness Trend feature, and click on [Fitness Trend help icon](https://i.imgur.com/tYsVzkQ.png)._
+
+    _This video also provide some help: https://www.youtube.com/watch?v=dJMbJ4VAHKk_
 
 - **What are HRSS, TRIMP, PSS, RSS, SSS?**
 
